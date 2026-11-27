@@ -1,0 +1,22 @@
+##                                      ESERCIZIO = AWK 
+
+## AWK: Scrivere un programma AWK che prende in input un file .csv e stampa il terzo campo solo se viene matchata la stringa "banana".
+## File di input di esempio:
+##        apple,banana,strawberry
+##        pear,peach,lemon
+##        banana,kiwi,orange
+## Output desiderato:
+##        strawberry
+##        orange
+##
+
+
+## Soluzione : prima cosa creo il file quindi vi awkfile.cvs e ci copio e incollo il contenuto della traccia . 
+
+## Successivamente mando il comando che stampa appunto il terzo campo dove voglio stampare in output il terzo campo
+## laddove venga matchata la stringa "banana" 
+## Praticamente , con -F do l'informazione che ogni field ovvero ogni colonna è separata da una virgola 
+## poi con /banana/ dico che voglio matchare la stringa banana , quindi tutte le righe che la contengono 
+## e con {print $3} dico che voglio stampare il terzo campo.
+
+awk -F ',' ' /banana/ {print $3} ' awkfile.csv 
