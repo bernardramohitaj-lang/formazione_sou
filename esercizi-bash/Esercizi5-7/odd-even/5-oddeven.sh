@@ -37,6 +37,7 @@ if ! [[ "$1" =~ ^[0-9]+$ ]]; then
     exit 2
 fi
 
+N="$1"
 
 # Ciclo da 1 a N: se il resto della divisione per 2 è 0 è pari, altrimenti dispari
 
